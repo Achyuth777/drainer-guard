@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Drainer Guard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Drainer Guard</h1>
+      <p class="lede">
+        Check a website or dApp URL before you connect a wallet. This tool warns on known phishing
+        hosts and impersonation tricks. It cannot prove a site is safe.
+      </p>
+
+      <form id="check-form">
+        <label class="visually-hidden" for="url-input">Website or dApp URL</label>
+        <input
+          id="url-input"
+          name="url"
+          type="text"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="https://app.example.com"
+          required
+        />
+        <button type="submit">Check</button>
+      </form>
+      <p class="status" id="list-status">Loading threat lists…</p>
+      <div class="examples">
+        <button type="button" data-example="https://app.uniswap.org">Official Uniswap</button>
+        <button type="button" data-example="https://app-uniswap.org">Fake Uniswap lookalike</button>
+        <button type="button" data-example="https://metamask.io.claim-airdrop.example">Brand-in-subdomain example</button>
+      </div>
+
+      <section id="result" hidden></section>
+
+      <section class="tips">
+        <h2>How drainers usually get in</h2>
+        <p>
+          They copy a familiar brand, rush you to click Connect, then ask you to sign a transaction
+          or token approval. The website never needs your seed phrase if you sign the wrong thing.
+        </p>
+        <ul>
+          <li>Bookmark official apps. Do not trust search ads or Discord/Twitter DMs.</li>
+          <li>Read the domain letter by letter. Lookalikes are the most common lure.</li>
+          <li>Never paste a recovery phrase into a website to “sync” or “validate” a wallet.</li>
+          <li>Unlimited token approvals are a common drain path. Reject unclear signatures.</li>
+        </ul>
+      </section>
+
+      <section class="limits">
+        <h2>Limits</h2>
+        <p>
+          Blocklists lag. Brand checks cover a small set of well-known products. Hosting this on
+          localhost does not inspect page JavaScript or on-chain contracts. When unsure, do not
+          connect.
+        </p>
+      </section>
+    </main>
+    <footer>
+      Defensive check only. Not financial advice. Lists include MetaMask eth-phishing-detect when
+      the network fetch succeeds.
+    </footer>
+    <style>
+      .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+      }
+    </style>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

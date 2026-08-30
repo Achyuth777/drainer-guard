@@ -1,0 +1,32 @@
+{
+  "description": "Official product domains used to detect impersonation. Never treat these as a 'safe to connect' list.",
+  "brands": [
+    { "name": "MetaMask", "domains": ["metamask.io", "metamask.app"] },
+    { "name": "Phantom", "domains": ["phantom.app", "phantom.com"] },
+    { "name": "Trust Wallet", "domains": ["trustwallet.com"] },
+    { "name": "Coinbase", "domains": ["coinbase.com", "wallet.coinbase.com"] },
+    { "name": "Binance", "domains": ["binance.com", "binance.us"] },
+    { "name": "Uniswap", "domains": ["uniswap.org"] },
+    { "name": "OpenSea", "domains": ["opensea.io"] },
+    { "name": "Blur", "domains": ["blur.io"] },
+    { "name": "Magic Eden", "domains": ["magiceden.io"] },
+    { "name": "Aave", "domains": ["aave.com"] },
+    { "name": "Lido", "domains": ["lido.fi"] },
+    { "name": "Curve", "domains": ["curve.fi", "curve.exchange"] },
+    { "name": "PancakeSwap", "domains": ["pancakeswap.finance"] },
+    { "name": "Jupiter", "domains": ["jup.ag"] },
+    { "name": "Raydium", "domains": ["raydium.io"] },
+    { "name": "dYdX", "domains": ["dydx.exchange", "dydx.trade"] },
+    { "name": "GMX", "domains": ["gmx.io"] },
+    { "name": "Arbitrum", "domains": ["arbitrum.io", "bridge.arbitrum.io"] },
+    { "name": "Optimism", "domains": ["optimism.io"] },
+    { "name": "Polygon", "domains": ["polygon.technology"] },
+    { "name": "Solana", "domains": ["solana.com"] },
+    { "name": "Ethereum", "domains": ["ethereum.org"] },
+    { "name": "Ledger", "domains": ["ledger.com"] },
+    { "name": "Trezor", "domains": ["trezor.io"] },
+    { "name": "Revoke.cash", "domains": ["revoke.cash"] },
+    { "name": "Etherscan", "domains": ["etherscan.io"] },
+    { "name": "Solscan", "domains": ["solscan.io"] }
+  ]
+}
