@@ -37,7 +37,7 @@ Those limits are intentional so the tool stays a defensive checker, not an attac
 
 ## Run locally (Windows)
 
-No Node or Python required. PowerShell serves the app on localhost.
+No Node or Python required. PowerShell serves the app on localhost. You need [Git](https://git-scm.com/downloads) for the clone step.
 
 ```powershell
 git clone https://github.com/Achyuth777/drainer-guard.git

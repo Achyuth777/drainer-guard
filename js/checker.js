@@ -350,7 +350,11 @@ async function loadMetamaskList() {
       source: "MetaMask eth-phishing-detect",
       fetchedAt: new Date().toISOString(),
     };
-    localStorage.setItem("drainer-guard-mm", JSON.stringify(snapshot));
+    try {
+      localStorage.setItem("drainer-guard-mm", JSON.stringify(snapshot));
+    } catch {
+      // Storage full or blocked: still use the list just downloaded.
+    }
     return snapshot;
   } catch (err) {
     const cached = localStorage.getItem("drainer-guard-mm");
