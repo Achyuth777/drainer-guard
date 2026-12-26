@@ -40,7 +40,8 @@ Those limits are intentional so the tool stays a defensive checker, not an attac
 No Node or Python required. PowerShell serves the app on localhost.
 
 ```powershell
-cd $HOME\drainer-guard
+git clone https://github.com/Achyuth777/drainer-guard.git
+cd drainer-guard
 .\Start-DrainerGuard.ps1
 ```
 
@@ -57,6 +58,28 @@ python3 -m http.server 8787
 ```
 
 Then open `http://127.0.0.1:8787/`. Opening `index.html` as a `file://` page may block the blocklist download.
+
+### Troubleshooting
+
+**"Running scripts is disabled on this system"**
+
+Windows is blocking PowerShell scripts. Run this one without changing your system settings:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\Start-DrainerGuard.ps1
+```
+
+**"Could not bind http://127.0.0.1:8787/. Is another copy already running?"**
+
+Something is already using port 8787. If it is an earlier copy of Drainer Guard, open the address in your browser or close that PowerShell window. Otherwise, change `$port` near the top of `Start-DrainerGuard.ps1`.
+
+**The status line says the MetaMask list could not be downloaded**
+
+The download failed and the browser has no cached copy. Blocklist matches will be missed until it loads. Check that you can reach `raw.githubusercontent.com`, then reload the page.
+
+**How to stop the server**
+
+Close the PowerShell window that is running it.
 
 ## How to use it
 
